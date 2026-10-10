@@ -8,12 +8,6 @@
   {
     "type": "single",
     "files": [
-      "01.jpg"
-    ]
-  },
-  {
-    "type": "single",
-    "files": [
       "04a.jpg"
     ]
   },
@@ -22,6 +16,42 @@
     "files": [
       "04b.jpg",
       "04c.jpg"
+    ]
+  },
+  {
+    "type": "single",
+    "files": [
+      "04d.jpg"
+    ]
+  },
+  {
+    "type": "single",
+    "files": [
+      "04e.jpg"
+    ]
+  },
+  {
+    "type": "single",
+    "files": [
+      "04f.jpg"
+    ]
+  },
+  {
+    "type": "single",
+    "files": [
+      "05.jpg"
+    ]
+  },
+  {
+    "type": "single",
+    "files": [
+      "05a.jpg"
+    ]
+  },
+  {
+    "type": "single",
+    "files": [
+      "05b.jpg"
     ]
   },
   {

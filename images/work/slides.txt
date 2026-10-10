@@ -34,9 +34,14 @@
 # ============================================================
 
 00.jpg
-01.jpg
 04a.jpg
 [vertical] 04b.jpg + 04c.jpg
+04d.jpg
+04e.jpg
+04f.jpg
+05.jpg
+05a.jpg
+05b.jpg
 
 [spread] 06.jpg + 07.jpg + 08.jpg + 09.jpg
 [spread-lower] 10.jpg + 11.jpg
