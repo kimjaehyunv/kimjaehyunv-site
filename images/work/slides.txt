@@ -45,10 +45,8 @@
 13.jpg
 14.jpg
 14a.jpg
-15.jpg
 16.jpg
 17.jpg
-18.jpg
 19.jpg
 19a.jpg
 [spread-quad] 20.jpg + 21.jpg + 22.jpg + 23.jpg
@@ -58,5 +56,4 @@
 27.jpg
 28.jpg
 29.jpg
-30.jpg
 31.jpg
