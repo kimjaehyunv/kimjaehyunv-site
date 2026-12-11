@@ -54,12 +54,11 @@
 02.jpg
 02a.jpg
 02b.jpg
-05.jpg
-07.JPG
+04.jpg
+04a.jpg
 [reduced-forty] 09.jpg
 11.JPG
 14.JPG
-17.JPG
 
 [contact] 19.jpg + 20.jpg + 21.jpg + 22.jpg
 
