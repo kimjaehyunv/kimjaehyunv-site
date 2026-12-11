@@ -44,9 +44,10 @@
 
 [opening] 00.jpg
 01.jpg
+01a.jpg
 02.jpg
 02a.jpg
-03.jpg
+02b.jpg
 04.jpg
 05.jpg
 07.JPG
