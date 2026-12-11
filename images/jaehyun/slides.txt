@@ -42,17 +42,14 @@
 #
 # ============================================================
 
-[opening] 00.jpg
+
 01.jpg
 01a.jpg
-02.jpg
 02a.jpg
 02b.jpg
 04.jpg
 05.jpg
 07.JPG
-08.jpg
-08a.jpg
 [reduced-forty] 09.jpg
 11.JPG
 14.JPG
@@ -61,11 +58,8 @@
 [contact] 19.jpg + 20.jpg + 21.jpg + 22.jpg
 
 23.jpg
-24.jpg
 [pair] 26.jpg + 27.jpg
 [reduced] 28.jpg
 29.JPG
-30.jpg
 30a.jpg
 31.jpg
-32.jpg
