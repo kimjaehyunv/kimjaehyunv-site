@@ -70,19 +70,7 @@
   {
     "type": "single",
     "files": [
-      "10.JPG"
-    ]
-  },
-  {
-    "type": "single",
-    "files": [
       "11.JPG"
-    ]
-  },
-  {
-    "type": "single",
-    "files": [
-      "12.JPG"
     ]
   },
   {
@@ -90,19 +78,6 @@
     "files": [
       "14.JPG"
     ]
-  },
-  {
-    "type": "single",
-    "files": [
-      "15.jpg"
-    ]
-  },
-  {
-    "type": "single",
-    "files": [
-      "16.JPG"
-    ],
-    "variant": "lower-left"
   },
   {
     "type": "single",

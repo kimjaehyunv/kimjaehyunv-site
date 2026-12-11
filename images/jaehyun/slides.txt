@@ -53,12 +53,8 @@
 08.jpg
 08a.jpg
 [reduced-forty] 09.jpg
-10.JPG
 11.JPG
-12.JPG
 14.JPG
-15.jpg
-[lower-left] 16.JPG
 17.JPG
 
 [contact] 19.jpg + 20.jpg + 21.jpg + 22.jpg
