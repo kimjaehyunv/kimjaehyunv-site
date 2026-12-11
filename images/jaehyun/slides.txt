@@ -64,7 +64,7 @@
 [pair] 26.jpg + 27.jpg
 [reduced] 28.jpg
 29.JPG
-[small] 30.jpg
+30.jpg
 30a.jpg
 31.jpg
 32.jpg
