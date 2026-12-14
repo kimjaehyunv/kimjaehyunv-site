@@ -55,16 +55,9 @@
 02a.jpg
 02b.jpg
 04.jpg
-04a.jpg
 [reduced-forty] 09.jpg
-11.JPG
-14.JPG
-
-[contact] 19.jpg + 20.jpg + 21.jpg + 22.jpg
-
 23.jpg
 [pair] 26.jpg + 27.jpg
-[reduced] 28.jpg
 29.JPG
 30a.jpg
 31.jpg
