@@ -2,25 +2,6 @@
   {
     "type": "single",
     "files": [
-      "00.jpg"
-    ]
-  },
-  {
-    "type": "single",
-    "files": [
-      "04a.jpg"
-    ]
-  },
-  {
-    "type": "work-spread-pair-vertical",
-    "files": [
-      "04b.jpg",
-      "04c.jpg"
-    ]
-  },
-  {
-    "type": "single",
-    "files": [
       "04d.jpg"
     ]
   },
@@ -68,18 +49,6 @@
     "files": [
       "10.jpg",
       "11.jpg"
-    ]
-  },
-  {
-    "type": "single",
-    "files": [
-      "12.jpg"
-    ]
-  },
-  {
-    "type": "single",
-    "files": [
-      "13.jpg"
     ]
   },
   {
@@ -161,12 +130,6 @@
     "type": "single",
     "files": [
       "29.jpg"
-    ]
-  },
-  {
-    "type": "single",
-    "files": [
-      "31.jpg"
     ]
   }
 ]
