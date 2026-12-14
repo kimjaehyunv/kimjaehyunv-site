@@ -41,7 +41,6 @@
 05b.jpg
 
 [spread] 06.jpg + 07.jpg + 08.jpg + 09.jpg
-[spread-lower] 10.jpg + 11.jpg
 
 14.jpg
 14a.jpg
