@@ -45,8 +45,6 @@
 05f.jpg
 05g.jpg
 05h.jpg
-05i.jpg
-05j.jpg
 
 [spread] 06.jpg + 07.jpg + 08.jpg + 09.jpg + 10.jpg + 11.jpg
 
