@@ -38,19 +38,14 @@
 04f.jpg
 05.jpg
 05a.jpg
-05b.jpg
 
 [spread] 06.jpg + 07.jpg + 08.jpg + 09.jpg
 
-14.jpg
 14a.jpg
-16.jpg
 17.jpg
-19.jpg
 19a.jpg
 [spread-quad] 20.jpg + 21.jpg + 22.jpg + 23.jpg
 24.jpg
-25.jpg
 26.jpg
 27.jpg
 28.jpg

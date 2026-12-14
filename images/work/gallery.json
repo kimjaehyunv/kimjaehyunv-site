@@ -30,12 +30,6 @@
     ]
   },
   {
-    "type": "single",
-    "files": [
-      "05b.jpg"
-    ]
-  },
-  {
     "type": "work-spread",
     "files": [
       "06.jpg",
@@ -47,31 +41,13 @@
   {
     "type": "single",
     "files": [
-      "14.jpg"
-    ]
-  },
-  {
-    "type": "single",
-    "files": [
       "14a.jpg"
     ]
   },
   {
     "type": "single",
     "files": [
-      "16.jpg"
-    ]
-  },
-  {
-    "type": "single",
-    "files": [
       "17.jpg"
-    ]
-  },
-  {
-    "type": "single",
-    "files": [
-      "19.jpg"
     ]
   },
   {
@@ -93,12 +69,6 @@
     "type": "single",
     "files": [
       "24.jpg"
-    ]
-  },
-  {
-    "type": "single",
-    "files": [
-      "25.jpg"
     ]
   },
   {
